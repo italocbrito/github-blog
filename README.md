@@ -1,54 +1,115 @@
-# React + TypeScript + Vite
+# GitHub Blog
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal blog application powered by GitHub Issues and the GitHub Public API.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## About the Project (EN)
 
-## Expanding the ESLint configuration
+This project is a web application built with **Next.js** and **TypeScript** that uses GitHub Issues as a content management system for a personal blog.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Instead of relying on a traditional backend or database, posts are created and managed directly through GitHub Issues. The application consumes data from the GitHub Public API and renders posts dynamically, demonstrating an API-driven frontend architecture.
 
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+The project focuses on practical frontend engineering concepts, including:
+
+* API integration and asynchronous data fetching
+* Dynamic routing
+* Markdown rendering
+* State and UI management
+* Maintainable TypeScript structure
+* Real-world application organization
+
+Recruiter note: running the project locally is optional. The screenshots below illustrate the main functionality and user flow.
+
+---
+
+## Sobre o Projeto (PT-BR)
+
+Este projeto é uma aplicação web desenvolvida com **Next.js** e **TypeScript** que utiliza Issues do GitHub como sistema de gerenciamento de conteúdo para um blog pessoal.
+
+Em vez de utilizar backend próprio ou banco de dados, os posts são criados e gerenciados diretamente como Issues de um repositório. A aplicação consome dados da API pública do GitHub e renderiza o conteúdo dinamicamente, demonstrando uma arquitetura frontend orientada a APIs.
+
+O projeto explora conceitos práticos de engenharia frontend, incluindo:
+
+* Integração com APIs REST
+* Rotas dinâmicas
+* Renderização de Markdown
+* Gerenciamento de estado e interface
+* Organização de código em TypeScript
+* Estrutura próxima a aplicações reais
+
+Observação para recrutadores: não é necessário executar o projeto. Os screenshots abaixo demonstram o funcionamento principal.
+
+---
+
+## Screenshots
+
+### Home / Post Listing
+
+![Home](https://i.imgur.com/6DjUnjf.png)
+
+### Post View
+
+![Post](https://i.imgur.com/8EPzDhy.png)
+
+### Actual Github Issue Fetched
+
+![Search](https://i.imgur.com/50s1Nwk.png)
+
+---
+
+## Technical Overview
+
+### Stack
+
+* Next.js
+* TypeScript
+* React
+* GitHub REST API
+* Markdown rendering
+
+### Concepts Demonstrated
+
+* API-driven UI architecture
+* Data fetching patterns
+* Component composition
+* Dynamic routes
+* Search and filtering logic
+* Separation of concerns
+
+---
+
+## Running Locally (Optional)
+
+```bash
+git clone https://github.com/italocbrito/github-blog.git
+cd github-blog
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Project Purpose
 
-export default tseslint.config({
-  plugins: {
-    // Add the react-x and react-dom plugins
-    'react-x': reactX,
-    'react-dom': reactDom,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended typescript rules
-    ...reactX.configs['recommended-typescript'].rules,
-    ...reactDom.configs.recommended.rules,
-  },
-})
-```
+This repository exists as a portfolio project intended to demonstrate how an application can be built using an external platform as a data source instead of a traditional backend.
+
+The focus is on architectural decisions, code organization, and practical frontend development patterns.
+
+---
+
+## About the Author
+
+Software Engineer focused on building maintainable and user-centered web applications.
+
+Based in Brazil and open to remote and international opportunities.
+
+LinkedIn: <https://www.linkedin.com/in/italocbrito/>
+Portfolio: <https://github.com/italocbrito>
+Email: <italobrito@outlook.com>
+
+---
+
+## License
+
+This project is available for educational and portfolio purposes.
